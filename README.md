@@ -63,4 +63,4 @@ This project is developed as an **academic mini project** to demonstrate core **
 2. Navigate to the project directory  
 3. Compile the program:
 ```bash
-g++ "ATM MACHINE.cpp" -o atm
+c++ "ATM MACHINE.cpp" -o atm
